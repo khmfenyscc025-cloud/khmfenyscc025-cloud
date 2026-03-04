@@ -1,5 +1,10 @@
-## Hi there 👋
+## Hi there 👋 I'm a Software Engineer by trade, Designer by heart. I specialize in turning complex problems into simple, elegant, and user-friendly digital experiences.
 
+
+**💻 Development:**
+
+
+**🎨 Design:**
 <!--
 **khmfenyscc025-cloud/khmfenyscc025-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
